@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-145127-E1F7-LeftEngelInverse",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "2433411af1e981fce1967838e1b75a63989059d89a4d3a198416d542808f436a",
+      "source": {
+        "revision": "e145d7700511c4e40e86d6de3da84168a98625fe",
+        "path": "README.md",
+        "sha256": "cf0eef8d3abdffdaead3f15ee6a1eb54b075bcad67d664feddb7502da293bf46",
+        "authors": [
+          "A. Abdollahi"
+        ],
+        "locator": "ConjectureBench, kourovka-main-17-009, statement.text, lines 1 and 2 before the signature",
+        "prior_credit": "A. Abdollahi posed Problem 17.9 in the Kourovka Notebook. His survey fixes the commutator convention. The catalog record is by Bespoke Labs."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is there a group $G$ with a left Engel element $a$ for which $a^{-1}$ is not left Engel?",
+          "title": "Can a left Engel element have an inverse that is not left Engel?",
+          "value": "A product of two left Engel elements can fail to be left Engel. This question isolates the effect of inversion on a single element."
+        },
+        "zh": {
+          "statement": "是否存在群 $G$ 和左 Engel 元 $a$，使 $a^{-1}$ 不是左 Engel 元？",
+          "title": "左 Engel 元的逆元能否不再是左 Engel 元？",
+          "value": "两个左 Engel 元的乘积可能不再是左 Engel 元。这道题单独考察取逆这一操作。"
+        }
+      }
+    }
+  }
 }
