@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "若大宇宙有例子，取元素和逆元失效见证生成的可数子群，正条件遗传且反例保留，故小宇宙足够。",
+      "clause": "group",
+      "conclusion": "只需一个群和其中一个元素同时满足正反两项性质。",
+      "definitions": "普通群结构提供单位元、逆元和乘法，足够定义迭代交换子。",
+      "dependencies": "群类型的存在量化允许随后各项在同一个群内计算。",
+      "hypotheses": "问题没有要求群有限、线性或满足有界幂条件。",
+      "nonvacuity": "二元生成子群是有限字的像，可转移到小类型，未假定所求例子存在。",
+      "quantifiers": "在同一存在量词序列中先选群及群结构，再取群元素。",
+      "scope_and_credit": "题目首句问存在性，未增加有限性等额外限制。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "零次保留原输入，单位元再迭代仍为单位元。",
+      "clause": "word",
+      "conclusion": "迭代一次得到综述首页约定的交换子，递推保持左结合。",
+      "definitions": "初值为测试元素，后继将前值的逆、固定元的逆、前值和固定元依序相乘。",
+      "dependencies": "递归只使用自然数和群运算，避免混用其他交换子约定。",
+      "hypotheses": "每一步把固定元素置于交换子的第二个位置。",
+      "nonvacuity": "在交换群中第一次迭代即为单位元，可直接检验符号。",
+      "quantifiers": "对任意测试元素和固定元素，以自然数为递归指标。",
+      "scope_and_credit": "原题的左 Engel 一词按第四条引文首页的次序展开。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "允许零次只额外涵盖单位输入，而它在一次时也成立。",
+      "clause": "left",
+      "conclusion": "一旦某次等于单位元，后面每次都仍等于单位元。",
+      "definitions": "该次数的迭代值等于单位元就是左 Engel 条件。",
+      "dependencies": "全称和存在量词的顺序与综述首段的定义一致。",
+      "hypotheses": "次数允许依赖测试元素，不要求所有输入有共同上界。",
+      "nonvacuity": "群的单位元作固定元时，所有测试元素一次即满足条件。",
+      "quantifiers": "先任取测试元素，再为它选择自然数次数。",
+      "scope_and_credit": "综述第十三页的三次统一界是更强限制，不能替换原条件。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "若元素等于其逆则正反要求矛盾，自动排除单位元和对合。",
+      "clause": "inverse",
+      "conclusion": "精确询问取逆能否破坏该性质，保留存在反例的方向。",
+      "definitions": "否定作用于整个左 Engel 谓词，逆运算只作用于固定元。",
+      "dependencies": "群取逆和命题否定足够表达第二行的失败要求。",
+      "hypotheses": "要求原元素本身满足左 Engel 性质，两项共同成立。",
+      "nonvacuity": "交换群内逆元也满足条件，故不能提供反例，问题本身并未预设可解答性。",
+      "quantifiers": "先固定同一元素，逆元失效意味着存在一个测试元素对所有次数均失败。",
+      "scope_and_credit": "乘积反例不能给出逆元反例，线性群中几乎 Engel 的结论也不替代本题。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "30132692d91f9498c90935f398b249f60a42ac2e319f5b1c0b397ff5d80f6411",
+  "repository": "lean4human/L4H-20261217-145127-E1F7-LeftEngelInverse",
+  "reviewer_operation": "site-review-PGhrG4oTnOEBg8MBGPLNjhz8zrKLuy4mYQTFhxD2qZ0",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "原文的群存在性、左 Engel 元的定义和逆元失效均已保留。四个片段分别核对环境群、左结合递归、依赖输入的次数和逆元上的否定。若存在见证，只需保留给定元素与一个失效输入生成的可数子群，不会因为类型宇宙遗漏反例。",
+  "source_digest": "cf0eef8d3abdffdaead3f15ee6a1eb54b075bcad67d664feddb7502da293bf46",
+  "target_id": "proposition"
+}
