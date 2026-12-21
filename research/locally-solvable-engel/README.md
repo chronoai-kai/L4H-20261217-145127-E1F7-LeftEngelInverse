@@ -26,3 +26,11 @@ lean --trust=0 -DwarningAsError=true ResiduallySolvableOrbit.lean
 ~~~
 
 Lean 4.35.0 with Mathlib revision `56a005855ea17e0b0958f73ec801ae140b0a1679` reported propext, Classical.choice and Quot.sound for the new audited declarations. The original code and explanation are licensed under CC BY 4.0.
+
+## A criterion using an infinite cyclic action
+
+Lean proves that the frozen existence question is equivalent to the existence of a group with an automorphism $\beta$ satisfying two orbit conditions. For every group element, iteration of $s\mapsto s^{-1}\beta(s)$ reaches the identity. For some element, iteration of $s\mapsto s^{-1}\beta^{-1}(s)$ never does.
+
+Given the automorphism, take the semidirect product with an infinite cyclic group and let its generator $t$ act by $t^{-1}st=\beta(s)$. In the first commutator with $t$, a left factor that is a power of $t$ cancels. The subsequent commutators are the displacement iterates in the normal factor. For the converse, a hypothetical witness supplies $\beta$ by conjugation. This checks the cyclic-action step of the written reduction. Its more restrictive finite triangular presentation and the existence question remain open in this formalization. [Written construction by AlyciaBHZ](https://github.com/lean4human/L4H-20261217-145127-E1F7-LeftEngelInverse/issues/2#issuecomment-7876111921)
+
+After compiling the frozen target, replay `lean --trust=0 -DwarningAsError=true CyclicActionCriterion.lean` with the same pinned Mathlib workspace. No other research modules are needed for this replay. Both audited declarations use propositional extensionality, classical choice and quotient soundness. The original addition uses CC BY 4.0.
