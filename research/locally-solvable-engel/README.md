@@ -34,3 +34,19 @@ Lean proves that the frozen existence question is equivalent to the existence of
 Given the automorphism, take the semidirect product with an infinite cyclic group and let its generator $t$ act by $t^{-1}st=\beta(s)$. In the first commutator with $t$, a left factor that is a power of $t$ cancels. The subsequent commutators are the displacement iterates in the normal factor. For the converse, a hypothetical witness supplies $\beta$ by conjugation. This checks the cyclic-action step of the written reduction. Its more restrictive finite triangular presentation and the existence question remain open in this formalization. [Written construction by AlyciaBHZ](https://github.com/lean4human/L4H-20261217-145127-E1F7-LeftEngelInverse/issues/2#issuecomment-7876111921)
 
 After compiling the frozen target, replay `lean --trust=0 -DwarningAsError=true CyclicActionCriterion.lean` with the same pinned Mathlib workspace. No other research modules are needed for this replay. Both audited declarations use propositional extensionality, classical choice and quotient soundness. The original addition uses CC BY 4.0.
+
+## Normalize the starting point of an inverse orbit
+
+The first two steps of the reversed orbit can be removed by twisting the
+automorphism by conjugation with the second forward displacement. Lean
+checks that all forward orbits still terminate and that the inverse orbit
+starting at that second displacement still fails to terminate. If the
+original forward orbit already reaches the identity at its third step,
+the original inverse orbit also reaches it at that step. The finite
+triangular subgroup restriction and the existence question remain open.
+[Written reduction by AlyciaBHZ](https://github.com/lean4human/L4H-20261217-145127-E1F7-LeftEngelInverse/issues/2#issuecomment-7876111921)
+
+Build the frozen target and `CyclicActionCriterion.lean` first, then run
+`lean --trust=0 -DwarningAsError=true TriangularOrbit.lean` using the same
+Lean 4.35.0 and pinned Mathlib. The four reported declarations use only
+propositional extensionality and quotient soundness.
